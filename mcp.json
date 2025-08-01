@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "test-fast-mcp": {
+      "command": "uv",
+      "args": ["run", "python", "main.py"],
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}
